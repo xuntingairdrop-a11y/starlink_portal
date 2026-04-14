@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starlink Cable & WiFi Service</title>
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --card-bg: #161b22;
+            --accent-orange: #ff8c00;
+            --accent-pink: #ff0080;
+            --text-gray: #8b949e;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: white;
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center; /* အားလုံးကို ဗဟိုချက်မှာ စီမည် */
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* UI Box များ အားလုံး Width တူအောင် ထိန်းထားသည့် Wrapper */
+        .content-wrapper {
+            width: 100%;
+            max-width: 360px; /* ဖုန်း screen အတွက် အံကိုက် width */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .promo-banner {
+            background: linear-gradient(90deg, var(--accent-orange) 0%, var(--accent-pink) 100%);
+            width: 100%; /* wrapper ရဲ့ width အပြည့်ယူမည် */
+            padding: 15px;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 0.8rem;
+            font-weight: 800;
+            color: white;
+            box-shadow: 0 4px 20px rgba(255, 140, 0, 0.3);
+            margin-bottom: 40px;
+        }
+
+        .main-icon {
+            width: 160px;
+            height: 160px;
+            background: var(--card-bg);
+            border-radius: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid #30363d;
+            margin-bottom: 40px;
+        }
+
+        .main-icon span { font-size: 60px; }
+
+        .input-area {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 15px; /* Input နဲ့ Button ကြား အကွာအဝေး */
+            margin-bottom: 30px;
+        }
+
+        input {
+            width: 100%;
+            background: var(--card-bg);
+            border: 1px solid #30363d;
+            padding: 18px;
+            border-radius: 15px;
+            color: white;
+            text-align: center;
+            font-size: 1.1rem;
+            outline: none;
+            box-sizing: border-box;
+        }
+
+        .btn-connect {
+            width: 100%;
+            background: linear-gradient(90deg, var(--accent-orange), var(--accent-pink));
+            color: white;
+            border: none;
+            padding: 18px;
+            border-radius: 15px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            cursor: pointer;
+        }
+
+        .btn-call {
+            color: var(--accent-orange);
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.95rem;
+            text-align: center;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+
+        .bottom-nav {
+            background: #1f2937;
+            width: 100%;
+            padding: 20px;
+            border-radius: 20px;
+            text-align: center;
+            font-size: 0.85rem;
+            margin-top: auto;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="content-wrapper">
+        <div class="promo-banner">
+            🚀 ULTRA-FAST STARLINK CABLE CONNECTION
+        </div>
+
+        <div class="main-icon">
+            <span>🔌</span>
+            <p style="margin-top:10px; font-size: 0.75rem; color: var(--accent-orange); font-weight: bold; letter-spacing: 1px;">CABLE READY</p>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="voucher" placeholder="Voucher Code ရိုက်ထည့်ပါ">
+            <button class="btn-connect" onclick="connect()">ချိတ်ဆက်မည်</button>
+        </div>
+        
+        <a href="tel:09xxxxxxxxx" class="btn-call">
+            📞 အိမ်တိုင်ရာရောက် Cable တပ်ဆင်ရန် ခေါ်ဆိုပါ
+        </a>
+
+        <div class="bottom-nav">
+            <span style="color: var(--text-gray);">မိုးရွာလည်း လိုင်းမထစ်သော Cable စနစ်ကို အသုံးပြုပါ</span>
+        </div>
+    </div>
+
+    <script>
+        function connect() {
+            const val = document.getElementById('voucher').value;
+            if(!val) return alert("Voucher Code ထည့်ပါ");
+            alert("Starlink ကွန်ရက်သို့ ချိတ်ဆက်နေပါပြီ...");
+        }
+    </script>
+</body>
+</html>
